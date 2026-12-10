@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Daniel Macedo, desenvolvedor Backend e Full-Stack de São Paulo">
+  <title>Daniel Macedo, desenvolvedor Backend e Full-Stack</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#8250df"/></linearGradient>
+    <style>
+      .n { font: 700 54px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif; fill: #1f2328; }
+      .r { font: 600 22px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif; fill: #31383f; }
+      .l { font: 400 16px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif; fill: #59636e; }
+      .c { font: 500 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif; fill: #1f2328; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="258" rx="16" fill="url(#bg)" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="60" y="48" width="64" height="5" rx="2.5" fill="url(#ac)"/>
+  <text x="60" y="112" class="n">Daniel Macedo</text>
+  <text x="60" y="152" class="r">Desenvolvedor Backend &amp; Full-Stack</text>
+  <text x="60" y="178" class="l">São Paulo, Brasil  ·  APIs, web apps e automações com IA</text>
+  <rect x="60" y="196" width="67" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="93" y="216" text-anchor="middle" class="c">Java</text>
+  <rect x="137" y="196" width="131" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="203" y="216" text-anchor="middle" class="c">Spring Boot</text>
+  <rect x="278" y="196" width="122" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="339" y="216" text-anchor="middle" class="c">TypeScript</text>
+  <rect x="410" y="196" width="76" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="448" y="216" text-anchor="middle" class="c">React</text>
+  <rect x="496" y="196" width="85" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="538" y="216" text-anchor="middle" class="c">Python</text>
+</svg>
