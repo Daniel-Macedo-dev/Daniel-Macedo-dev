@@ -14,8 +14,9 @@ TZ = dt.timezone(dt.timedelta(hours=-3), "BRT")  # São Paulo (no DST since 2019
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "images" / "habits.svg"
 
-BG, BORDER, TRACK = "#161b22", "#30363d", "#21262d"
-TITLE, TEXT, MUTED, KEY, VALUE, ACCENT = "#79c0ff", "#c9d1d9", "#8b949e", "#ffa657", "#a5d6ff", "#7ee787"
+BG, BORDER, TRACK = "#0a0908", "#2a2426", "#1c1819"
+TITLE, TEXT, MUTED, KEY, VALUE, ACCENT = "#d46a7e", "#f2f4f3", "#9a9d9c", "#d46a7e", "#f2f4f3", "#d46a7e"
+BAR, BAR_HOT = "#6b6e6d", "#a83248"
 MONO = "Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace"
 
 
@@ -95,14 +96,14 @@ def bars(rows, x, y, step, label_w, track_w):
         out.append(
             f'<text x="{x}" y="{cy + 5}" font-family="{MONO}" font-size="15" fill="{KEY if hot else TEXT}">{esc(label)}</text>'
             f'<rect x="{bx}" y="{cy - 5}" width="{track_w}" height="10" rx="5" fill="{TRACK}"/>'
-            f'<rect x="{bx}" y="{cy - 5}" width="{w:.1f}" height="10" rx="5" fill="{KEY if hot else VALUE}"/>'
+            f'<rect x="{bx}" y="{cy - 5}" width="{w:.1f}" height="10" rx="5" fill="{BAR_HOT if hot else BAR}"/>'
             f'<text x="{bx + track_w + 62}" y="{cy + 5}" text-anchor="end" font-family="{MONO}" font-size="15" fill="{KEY if hot else MUTED}">{v / total * 100:.1f}%</text>')
     return "\n  ".join(out)
 
 
 def rule(x, y, title, width_chars, px):
-    return (f'<text x="{x}" y="{y}" font-family="{MONO}" font-size="15" textLength="{px}" lengthAdjust="spacing"><tspan fill="#484f58">- </tspan>'
-            f'<tspan fill="{TITLE}" font-weight="700">{esc(title)}</tspan><tspan fill="#484f58"> {"—" * (width_chars - len(title) - 3)}</tspan></text>')
+    return (f'<text x="{x}" y="{y}" font-family="{MONO}" font-size="15" textLength="{px}" lengthAdjust="spacing"><tspan fill="#6b6e6d">- </tspan>'
+            f'<tspan fill="{TITLE}" font-weight="700">{esc(title)}</tspan><tspan fill="#6b6e6d"> {"—" * (width_chars - len(title) - 3)}</tspan></text>')
 
 
 def build(times, wd):
@@ -130,7 +131,7 @@ def build(times, wd):
   <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>
   <text x="40" y="50" font-family="{MONO}" font-size="15" fill="{MUTED}">~/daniel <tspan fill="{ACCENT}">❯</tspan> <tspan fill="{TEXT}">git log --author=daniel | habits</tspan></text>
   <text x="40" y="92" font-family="{MONO}" font-size="24" font-weight="700" fill="{TITLE}"><tspan fill="{KEY}">{glyph}</tspan> I'm {esc(persona)}</text>
-  <text x="40" y="122" font-family="{MONO}" font-size="15" fill="#9da7b3">peak hour <tspan fill="{VALUE}">{peak:02d}:00</tspan> (São Paulo) · busiest day <tspan fill="{VALUE}">{top_day}</tspan> · from <tspan fill="{VALUE}">{len(times):,}</tspan> public commits</text>
+  <text x="40" y="122" font-family="{MONO}" font-size="15" fill="#b8bbba">peak hour <tspan fill="{VALUE}">{peak:02d}:00</tspan> (São Paulo) · busiest day <tspan fill="{VALUE}">{top_day}</tspan> · from <tspan fill="{VALUE}">{len(times):,}</tspan> public commits</text>
   {rule(40, 162, "Time of day", 50, 432)}
   {bars(tod, 40, y0, step_t, 150, 220)}
   {rule(530, 162, "Day of week", 50, 432)}

@@ -18,8 +18,8 @@ OUT = ROOT / "images" / "card.svg"
 OUT_MOBILE = ROOT / "images" / "card-mobile.svg"
 
 # GitHub dark palette (contrast >= 7:1 on the card background)
-BG, BORDER = "#161b22", "#30363d"
-KEY, VALUE, DOTS, TITLE, MUTED, ACCENT = "#ffa657", "#a5d6ff", "#484f58", "#79c0ff", "#8b949e", "#7ee787"
+BG, BORDER = "#0a0908", "#2a2426"
+KEY, VALUE, DOTS, TITLE, MUTED, ACCENT = "#b8bbba", "#f2f4f3", "#6b6e6d", "#d46a7e", "#9a9d9c", "#b8bbba"
 FONT = "Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace"
 
 WIDTH = 62  # characters per text line (title rule, key ... value)
@@ -155,9 +155,6 @@ def build(data):
   <defs>
     <clipPath id="av"><rect x="36" y="{iy}" width="{size}" height="{size}" rx="14"/></clipPath>
     <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1" fill="#000" opacity="0.28"/></pattern>
-    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#79c0ff" stop-opacity="0.10"/><stop offset="1" stop-color="#d2a8ff" stop-opacity="0.12"/>
-    </linearGradient>
     <style>
       .t {{ font-family: {FONT}; font-size: 15.5px; white-space: pre; }}
       .cursor {{ animation: blink 1.1s steps(1) infinite; }}
@@ -168,7 +165,6 @@ def build(data):
   <rect x="1" y="1" width="998" height="{height - 2}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>
   <g clip-path="url(#av)">
     <image x="36" y="{iy}" width="{size}" height="{size}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{img}" xlink:href="data:image/jpeg;base64,{img}"/>
-    <rect x="36" y="{iy}" width="{size}" height="{size}" fill="url(#tint)"/>
     <rect x="36" y="{iy}" width="{size}" height="{size}" fill="url(#scan)"/>
   </g>
   <rect x="36" y="{iy}" width="{size}" height="{size}" rx="14" fill="none" stroke="{BORDER}" stroke-width="1.5"/>

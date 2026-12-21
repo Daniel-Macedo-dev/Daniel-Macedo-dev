@@ -51,7 +51,7 @@ jobs:
       - name: Streak card
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=${{ github.repository_owner }}&card_width=1000&card_height=200&hide_border=false&border=30363d&border_radius=14&background=161b22&ring=79c0ff&fire=ffa657&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffa657&sideLabels=a5d6ff&dates=8b949e&stroke=30363d
+          options: user=${{ github.repository_owner }}&card_width=1000&card_height=200&hide_border=false&border=2a2426&border_radius=14&background=0a0908&ring=a83248&fire=d46a7e&currStreakNum=f2f4f3&sideNums=f2f4f3&currStreakLabel=d46a7e&sideLabels=f2f4f3&dates=9a9d9c&stroke=2a2426
           path: profile/streak-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
