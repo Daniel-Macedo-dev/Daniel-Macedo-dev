@@ -164,7 +164,7 @@ def build(data):
   </defs>
   <rect x="1" y="1" width="998" height="{height - 2}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>
   <g clip-path="url(#av)">
-    <image x="36" y="{iy}" width="{size}" height="{size}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{img}" xlink:href="data:image/jpeg;base64,{img}"/>
+    <image x="36" y="{iy}" width="{size}" height="{size}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{img}"/>
     <rect x="36" y="{iy}" width="{size}" height="{size}" fill="url(#scan)"/>
   </g>
   <rect x="36" y="{iy}" width="{size}" height="{size}" rx="14" fill="none" stroke="{BORDER}" stroke-width="1.5"/>
@@ -232,7 +232,7 @@ def build_mobile(data):
   </defs>
   <rect x="1" y="1" width="{MOBILE_W - 2}" height="{height - 2}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>
   <g clip-path="url(#av)">
-    <image x="{ax}" y="{ay}" width="{av}" height="{av}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{img}" xlink:href="data:image/jpeg;base64,{img}"/>
+    <image x="{ax}" y="{ay}" width="{av}" height="{av}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{img}"/>
     <rect x="{ax}" y="{ay}" width="{av}" height="{av}" fill="url(#scan)"/>
   </g>
   <rect x="{ax}" y="{ay}" width="{av}" height="{av}" rx="12" fill="none" stroke="{BORDER}" stroke-width="1.5"/>
